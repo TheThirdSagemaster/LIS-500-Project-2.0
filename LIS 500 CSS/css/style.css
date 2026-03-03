@@ -1,0 +1,114 @@
+/* Color Palette 
+
+Brick Ember - ba2d0b
+Deep Forest - 003e1f
+Onyx        - 01110a
+Dark Orange - da6900
+White       - ffffff
+
+*/
+
+/* Main/Body */
+
+body {
+    background-color: #003e1f;
+    margin: 0;
+    background-image:url("/images/background.jpg");
+    background-size: cover; 
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    font-size: larger;
+    font-family: 'Courier New', Times New Roman, Sans-Serif;
+}
+
+P {
+    font-weight: 540;
+}
+
+/*Navigation Bar Design */
+
+ul.topnav {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: White;
+  Font-family: Georgia, Arial, Sans-Serif;
+}
+
+ul.topnav li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+  background-color: #da6900;
+}
+
+ul.topnav li a:hover {
+  background-color: #748CAB;
+  color: white;
+}
+
+/* Links */
+
+a {
+    padding: 1px 1px;
+    transition: background-color 0.3s ease;
+    color: #ba2d0b;
+}
+
+a:hover {
+    background-color: white;
+    border-radius: 5px;
+}
+
+/* Images */
+
+img {
+    float:right;
+    border-radius: 50%;
+}
+
+/* Headers */
+
+h1, h2, h3 {
+    color: white; 
+    /* display: inline-block;
+    background-color: #01110a; Haven't quite cracked how to work this in and keep it centered */
+    padding: 10px 20px;
+    text-align: center;
+    font-family: 'Monotype Corsiva', Times New Roman;
+}
+
+h1 {
+        font-size: 40px;
+}
+h2 {
+        font-size: 30px;
+    clear: both;
+    }
+
+/* Footers */
+
+footer {
+    margin:auto;
+    font-size: small
+}
+
+/* Classes & Other Misc. */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto; 
+    padding: 0 20px;
+    background-color: #003e1f;
+    min-height: 100vh;
+}
+
+.demo {
+    color: blue;
+}
+#demo {
+    color: green;
+}
